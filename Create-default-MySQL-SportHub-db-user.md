@@ -1,4 +1,4 @@
-Заходити в MySQL Workbench, при цьому у вас має бути запущений сам MySQL:
+Заходите в MySQL Workbench, при цьому у вас має бути запущений сам MySQL:
 ![](https://user-images.githubusercontent.com/87619450/232875752-0fcc404c-9722-40e8-90ca-129b0749f62a.png)
 Тут створюєте нового користувача, у всіх в базі він має бути однаковий:
 ![](https://user-images.githubusercontent.com/87619450/232877126-8cb069ae-341d-4361-ae60-fd70a1a4fc13.png)
